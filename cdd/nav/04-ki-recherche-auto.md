@@ -4,86 +4,86 @@ Automatisch gesammelte Links — **Schwerpunkt Deutsch** (heise, t3n, Golem, Net
 
 <!-- AUTO-RESEARCH:START -->
 <details class="accordion">
-<summary>2026-11-30 — Ericsson Mobility Report: Generative KI sorgt für deutlichen Anstieg beim Mobilfunk-Uplink (Golem.de · DE)</summary>
-<p>Der Datenverkehr durch generative KI-Anwendungen in Mobilfunknetzen hat sich laut Ericsson verfünffacht. Das Gesamtvolumen ist noch gering, außer im Upload. (&lt;a href="https://www.golem.de/specials/ericsson/"&gt;Ericsson&lt;/a&gt;, &lt;a href="https://www.golem.de/specials/mobilfunk/"&gt;Mobilfunk&lt;/a&gt;) &lt;img src="https://cpx.golem.de/c
+<summary>2026-12-07 — Join Google and Kaggle’s new AI Evaluation Intensive (Google AI Blog · EN)</summary>
+<p>&lt;img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp"&gt;Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.
 
-Link: https://www.golem.de/news/ericsson-mobility-report-generative-ki-sorgt-fuer-deutlichen-anstieg-beim-mobilfunk-uplink-2611-215833.html</p>
+Link: https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/</p>
 </details>
 
 <details class="accordion">
-<summary>2026-11-30 — (g+) Security: Kann KI Verschlüsselung knacken? (Golem.de · DE)</summary>
-<p>Nicht nur Quantencomputer bedrohen gängige Verschlüsselungsverfahren. Die Financial Times zeigt, warum auch KI zur Gefahr wird und Banken kaum vorbereitet sind. Von Michael Peel (&lt;a href="https://www.golem.de/specials/security/"&gt;Security&lt;/a&gt;, &lt;a href="https://www.golem.de/specials/ki/"&gt;KI&lt;/a&gt;) &lt;img src="https://cpx.gol
+<summary>2026-12-07 — (g+) KI am Handgelenk: Apple und Amazon wollen, dass wir nichts mehr vergessen. ... (Golem.de · DE)</summary>
+<p>Einen Monat lang testeten zwei Reporter der New York Times die mithörenden KI-Geräte von Apple und Amazon. Zum großen Missfallen ihrer Mitmenschen. Von Brian X. Chen und Kalley Huang (&lt;a href="https://www.golem.de/specials/ki/"&gt;KI&lt;/a&gt;, &lt;a href="https://www.golem.de/specials/apple/"&gt;Apple&lt;/a&gt;) &lt;img src="https://cpx.gole
 
-Link: https://www.golem.de/news/security-kann-ki-verschluesselung-knacken-2611-215827.html</p>
+Link: https://www.golem.de/news/ki-am-handgelenk-apple-und-amazon-wollen-dass-wir-nichts-mehr-vergessen-ob-das-eine-gute-idee-ist-2612-216097.html</p>
 </details>
 
 <details class="accordion">
-<summary>2026-11-30 — MCP-Server wird Pflicht: Google führt neue Regeln für KI-Agenten ein (Golem.de · DE)</summary>
-<p>Ab Februar 2027 gelten neue Regeln für den Zugriff von KI-Agenten auf Gmail, Drive und weitere Google-Dienste. (&lt;a href="https://www.golem.de/specials/ki/"&gt;KI&lt;/a&gt;, &lt;a href="https://www.golem.de/specials/google/"&gt;Google&lt;/a&gt;) &lt;img src="https://cpx.golem.de/cpx.php?class=17&amp;aid=215829&amp;page=1&amp;ts=1796053981" alt
+<summary>2026-12-07 — Freelancer-Kompass 2027: Warum Selbstständige jetzt auch KI-Agenten als Zielgruppe mitbedenken müssen (t3n · DE)</summary>
+<p>KI verändert nicht nur die Art und Weise, wie Freelancer:innen arbeiten – sondern auch, wie sie neue Aufträge gewinnen. Das geht aus dem Freelancer-Kompass 2027 hervor. Neue KI-Tools verändern den Arbeitsmarkt in rasantem Tempo. Freelancer:innen sind von diesem Wandel besonders stark betroffen und müssen sich im kommen
 
-Link: https://www.golem.de/news/mcp-server-wird-pflicht-google-fuehrt-neue-regeln-fuer-ki-agenten-ein-2611-215829.html</p>
+Link: https://t3n.de/news/freelancer-kompass-2027-warum-selbststaendige-jetzt-auch-ki-agenten-als-zielgruppe-mitbedenken-muessen-1777292/</p>
 </details>
 
 <details class="accordion">
-<summary>2026-11-30 — AWS Quick: Amazon stellt eigene Bürosoftware mit KI-Agenten vor (Golem.de · DE)</summary>
-<p>Mit Quick Docs, Quick Sheets und Quick Slides geht Amazon in Konkurrenz zu Microsofts Office-Produkten. KI-Agenten sollen die Arbeit erleichtern. (&lt;a href="https://www.golem.de/specials/aws/"&gt;AWS&lt;/a&gt;, &lt;a href="https://www.golem.de/specials/officesuite/"&gt;Office-Suite&lt;/a&gt;) &lt;img src="https://cpx.golem.de/cpx.php?class=17&
+<summary>2026-12-07 — Meta startet Muse in Deutschland: Was der KI-Assistent für dich erledigen kann (t3n · DE)</summary>
+<p>Deutsche User:innen mussten sich eine Weile gedulden, jetzt ist es soweit. Metas KI-Assistent Muse startet hierzulande durch. Wie du auf die Künstliche Intelligenz zugreifen kannst. Schon im September 2026 hat Meta seinen KI-Assistenten erstmals gezeigt. Muse soll User:innen im Alltag zahlreiche Aufgaben abnehmen. Deut
 
-Link: https://www.golem.de/news/aws-quick-amazon-stellt-eigene-buerosoftware-mit-ki-agenten-vor-2611-215828.html</p>
+Link: https://t3n.de/news/meta-muse-deutschland-ki-assistent-1777369/</p>
 </details>
 
 <details class="accordion">
-<summary>2026-11-30 — We're rolling out a new model training control for Search Services History. (Google AI Blog · EN)</summary>
-<p>&lt;img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp"&gt;Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.
+<summary>2026-12-07 — Künstliche Intelligenz: Metas KI-Assistent Muse in Deutschland gestartet (Golem.de · DE)</summary>
+<p>Muse kann Reisen buchen, Einkäufe erledigen und E-Mails verschicken. Zum Start sind unter anderem Sixt und Media Markt Saturn angebunden. (&lt;a href="https://www.golem.de/specials/ki/"&gt;KI&lt;/a&gt;, &lt;a href="https://www.golem.de/specials/datenschutz/"&gt;Datenschutz&lt;/a&gt;) &lt;img src="https://cpx.golem.de/cpx.php?class=17&amp;aid=216
 
-Link: https://blog.google/products-and-platforms/products/search/search-services-history-controls/</p>
+Link: https://www.golem.de/news/kuenstliche-intelligenz-metas-ki-assistent-muse-in-deutschland-gestartet-2612-216095.html</p>
 </details>
 
 <details class="accordion">
-<summary>2026-11-30 — LLM-Readability: Wie du deine Inhalte für Sprachmodelle aufbaust (t3n · DE)</summary>
-<p>Gute Texte allein reichen nicht. Wer in KI-Antworten vorkommen will, muss anders gliedern. Was du an deinen Absätzen ändern musst, mit Vorher-Nachher-Beispiel. Ich sehe das Muster in fast jedem GEO-Projekt: Die Texte sind fachlich korrekt, sie ranken bei Google auf der ersten Seite, und trotzdem nennt ChatGPT die Quell
+<summary>2026-12-07 — Neuer Job als Manager:in KI und Prozessautomatisierung gesucht? Schau dir unsere KI Jobs der Woche an (t3n · DE)</summary>
+<p>Unsere KI-Jobs der Woche für digitale Zukunftsgestalter. Entdecke die spannendsten Stellenangebote im Bereich Künstliche Intelligenz – von Machine Learning und Data Science über KI-gestützte Produktentwicklung bis hin zu innovativen Anwendungen in Marketing, Design, Projektmanagement und Business Development. Bad Nauhe
 
-Link: https://t3n.de/news/llm-readability-inhalte-aufbau-sprachmodelle-1758412/</p>
+Link: https://t3n.de/news/neuer-job-als-softwarearchitekt-fuer-kuenstliche-intelligenz-gesucht-schau-dir-unsere-ki-jobs-der-woche-1722550/</p>
 </details>
 
 <details class="accordion">
-<summary>2026-11-30 — „Digitalisierung ist nie ein IT-Projekt”: Wie eine Ledermanufaktur KI einsetzt (t3n · DE)</summary>
-<p>Artur Wagner digitalisiert die Ledermanufaktur Braun Büffel. Bei t3n Arbeit in Progress teilt er, warum er im mittelständischen Unternehmen zunächst Tools reduziert hat, aber bei Künstlicher Intelligenz einen anderen Weg geht. Künstliche Intelligenz in eine familiengeführte Ledermanufaktur bringen: Das ist seit Juni 20
+<summary>2026-12-07 — KI & Kryptografie: Mögliche Verschlüsselungskrise – was Nutzer jetzt tun sollten (Netzpolitik.org · DE)</summary>
+<p>Die Gefahr für Verschlüsselung ist derzeit groß, aber es gibt Werkzeuge. (Symbolbild) – Gemeinfrei-ähnlich freigegeben durch unsplash.com: Anton Savinov Seit Tagen ist davon die Rede, dass Verschlüsselung bald unsicher wird. Zwei Kryptografie-Expert:innen von der US-Bürgerrechtsorganisation EFF haben aufgeschrieben, wa
 
-Link: https://t3n.de/news/digitalisierung-ist-nie-ein-it-projekt-wie-eine-ledermanufaktur-ki-einsetzt-1776009/</p>
+Link: https://netzpolitik.org/2026/ki-kryptografie-moegliche-verschluesselungskrise-was-nutzer-jetzt-tun-sollten/</p>
 </details>
 
 <details class="accordion">
-<summary>2026-11-30 — Moralisch fragwürdig: Hedgefonds-Manager lässt seine Dates heimlich von Claude auswerten (t3n · DE)</summary>
-<p>Im Leben eines Hedgefonds-Managers spielt KI eine wichtige Rolle – das gilt auch für seine romantischen Beziehungen. Chatbots nutzt er heimlich beim Dating. Nachahmen sollte man das nicht. Chatbots sollen oft die Effizienz steigern oder neue Erkenntnisse liefern. Sie werden aber nicht immer dazu verwendet, um umfangrei
+<summary>2026-12-07 — Anzeige: Echo-Lautsprecher gibt es erneut zum Black-Friday-Tiefstpreis (Golem.de · DE)</summary>
+<p>Die meisten aktuellen Echo-Lautsprecher gibt es wieder zum Amazon-Tiefstpreis. Alle neuen Echo-Lautsprecher bieten den Zugriff auf die neue KI-Version Alexa+. (&lt;a href="https://www.golem.de/specials/amazon-echo-dot/"&gt;Echo Dot&lt;/a&gt;, &lt;a href="https://www.golem.de/specials/amazon/"&gt;Amazon&lt;/a&gt;) &lt;img src="https://cpx.golem.d
 
-Link: https://t3n.de/news/moralisch-fragwuerdig-hedgefonds-manager-laesst-seine-dates-heimlich-von-claude-auswerten-1776025/</p>
+Link: https://www.golem.de/news/anzeige-echo-lautsprecher-gibt-es-erneut-zum-black-friday-tiefstpreis-2612-216082.html</p>
 </details>
 
 <details class="accordion">
-<summary>2026-11-30 — KI-Boom unter Druck: Was Anleger aus den Börsenturbulenzen lernen können (t3n · DE)</summary>
-<p>Die jüngsten Kursausschläge zeigen, wie anfällig der KI-Boom ist. Worauf Anleger jetzt achten sollten und wie sie ihr Depot gegen weitere Turbulenzen wappnen. Wer Tech-Aktien im Depot hat, braucht derzeit starke Nerven. Nach Jahren mit zweistelligen Wachstumsraten stößt die KI-Rallye auf Widerstand. Ende November lag d
+<summary>2026-12-07 — Werbung bleibt erlaubt: Youtube streicht Tantiemen für KI-generierte Musik (Golem.de · DE)</summary>
+<p>Sollte sich ein KI-Titel in der Zukunft als Erfolg erweisen, behält sich Youtube eine erneute Änderung der Tantiemenregeln vor. (&lt;a href="https://www.golem.de/specials/ki/"&gt;KI&lt;/a&gt;, &lt;a href="https://www.golem.de/specials/youtube/"&gt;Youtube&lt;/a&gt;) &lt;img src="https://cpx.golem.de/cpx.php?class=17&amp;aid=216080&amp;page=1&amp
 
-Link: https://t3n.de/news/ki-boom-unter-druck-was-anleger-aus-den-boersenturbulenzen-lernen-koennen-1775823/</p>
+Link: https://www.golem.de/news/werbung-bleibt-erlaubt-youtube-streicht-tantiemen-fuer-ki-generierte-musik-2612-216080.html</p>
 </details>
 
 <details class="accordion">
-<summary>2026-11-30 — Linux-Kernel 7.4: Wegen KI werden 9.000 Codezeilen aus Linux-Kernel entfernt (Golem.de · DE)</summary>
-<p>Ein Treiber aus der Anfangszeit von Linux wird nicht mehr genutzt. Viele LLMs sehen das als Sicherheitsrisiko an. (&lt;a href="https://www.golem.de/specials/linux/"&gt;Linux&lt;/a&gt;, &lt;a href="https://www.golem.de/specials/ki/"&gt;KI&lt;/a&gt;) &lt;img src="https://cpx.golem.de/cpx.php?class=17&amp;aid=215806&amp;page=1&amp;ts=1796037961" al
+<summary>2026-12-07 — Snap Store: Vier Konten überschwemmen Ubuntus Apps Store mit über 800 Apps (Golem.de · DE)</summary>
+<p>Eines der Konten hat in nur 24 Stunden über 114 neue Apps in den Snap Store von Canonical gebracht. (&lt;a href="https://www.golem.de/specials/ki/"&gt;KI&lt;/a&gt;, &lt;a href="https://www.golem.de/specials/linux/"&gt;Linux&lt;/a&gt;) &lt;img src="https://cpx.golem.de/cpx.php?class=17&amp;aid=216074&amp;page=1&amp;ts=1796641981" alt="" width="1"
 
-Link: https://www.golem.de/news/linux-kernel-7-4-wegen-ki-werden-9-000-codezeilen-aus-linux-kernel-entfernt-2611-215806.html</p>
+Link: https://www.golem.de/news/canonical-vier-konten-ueberschwemmen-snap-store-mit-ueber-800-apps-2612-216074.html</p>
 </details>
 
 <details class="accordion">
-<summary>2026-11-30 — Arbeitsrechtler zu Entlassungswellen: Wer Mitarbeiter entlässt, darf sich nicht verstecken (Golem.de · DE)</summary>
-<p>Wie fair Firmen beim Stellenabbau vorgehen, kann über ihr Image entscheiden. Ein Freshfields-Arbeitsrechtler erklärt, was Führungskräfte ihren Mitarbeitern schuldig sind. Ein Interview von Torsten Landsberg (&lt;a href="https://www.golem.de/specials/it-jobs/"&gt;Arbeit&lt;/a&gt;, &lt;a href="https://www.golem.de/specials/ki/"&gt;KI&lt;/a&gt;)
+<summary>2026-12-07 — US-Geheimdienst: NSA will KI-gestützte Kryptografieforschung einschränken (Golem.de · DE)</summary>
+<p>KI-Modelle könnten gängige Verschlüsselungsverfahren schneller knacken als erwartet. Das hat auch die Geheimdienste aufgeschreckt. (&lt;a href="https://www.golem.de/specials/verschluesselung/"&gt;Verschlüsselung&lt;/a&gt;, &lt;a href="https://www.golem.de/specials/ki/"&gt;KI&lt;/a&gt;) &lt;img src="https://cpx.golem.de/cpx.php?class=17&amp;aid=2
 
-Link: https://www.golem.de/news/arbeitsrechtler-zu-entlassungswellen-wer-mitarbeiter-entlaesst-darf-sich-nicht-verstecken-2611-215655.html</p>
+Link: https://www.golem.de/news/us-geheimdienst-nsa-will-ki-gestuetzte-kryptografieforschung-einschraenken-2612-216077.html</p>
 </details>
 
 <details class="accordion">
-<summary>2026-11-27 — Usability Testing 101 (Nielsen Norman Group · EN)</summary>
-<p>Usability testing involves watching people use a design to uncover problems and opportunities. Anyone on a product team can learn this.
+<summary>2026-12-04 — UX Research Cheat Sheet (Nielsen Norman Group · EN)</summary>
+<p>Use this cheat sheet to choose UX research methods and activities for each stage of product development: Discover, Explore, Test, and Listen.
 
-Link: https://www.nngroup.com/articles/usability-testing-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication</p>
+Link: https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication</p>
 </details>
 <!-- AUTO-RESEARCH:END -->
