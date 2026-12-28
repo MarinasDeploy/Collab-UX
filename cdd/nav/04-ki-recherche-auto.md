@@ -4,73 +4,80 @@ Automatisch gesammelte Links — **Schwerpunkt Deutsch** (heise, t3n, Golem, Net
 
 <!-- AUTO-RESEARCH:START -->
 <details class="accordion">
-<summary>2026-12-21 — ChatGPT soll eine Bitlocker-Sperre unter Windows geknackt haben: Wie geht das? (t3n · DE)</summary>
-<p>Ein Entwickler hat ChatGPT auf einen Windows-Laptop losgelassen, der eigentlich durch Bitlocker verschlüsselt wurde. Die KI soll innerhalb kürzester Zeit einen Weg an der Sperre vorbeigefunden haben. Wie es dazu kam. Bitlocker schützt Dateien auf Windows-Systemen. Die Software kann den kompletten PC oder einzelne Festp
+<summary>2026-12-28 — (g+) Angestrebte Billionenbewertung: OpenAIs schwieriger Weg an die Börse (Golem.de · DE)</summary>
+<p>Die Financial Times hat mit Investoren gesprochen und interne Pläne für neue Einnahmequellen bei OpenAI recherchiert. Von George Hammond (&lt;a href="https://www.golem.de/specials/openai/"&gt;OpenAI&lt;/a&gt;, &lt;a href="https://www.golem.de/specials/boerse/"&gt;Börse&lt;/a&gt;) &lt;img src="https://cpx.golem.de/cpx.php?class=17&amp;aid=216779&
 
-Link: https://t3n.de/news/chatgpt-bitlocker-sperre-windows-geknackt-1779541/</p>
+Link: https://www.golem.de/news/angestrebte-billionenbewertung-openais-schwieriger-weg-an-die-boerse-2612-216779.html</p>
 </details>
 
 <details class="accordion">
-<summary>2026-12-21 — Neuer Job als Google CX &#038; KI Agent Engineer gesucht? Schau dir unsere KI Jobs der Woche an (t3n · DE)</summary>
+<summary>2026-12-28 — AI Slop: Französische Stadt geht gegen KI-Plakate vor (Golem.de · DE)</summary>
+<p>Vereine im südfranzösischen Sète können KI-generierte Plakate nicht mehr kostenlos von der städtischen Druckerei anfertigen lassen. (&lt;a href="https://www.golem.de/specials/ki/"&gt;KI&lt;/a&gt;, &lt;a href="https://www.golem.de/specials/software/"&gt;Software&lt;/a&gt;) &lt;img src="https://cpx.golem.de/cpx.php?class=17&amp;aid=216781&amp;page
+
+Link: https://www.golem.de/news/ai-slop-franzoesische-stadt-geht-gegen-ki-plakate-vor-2612-216781.html</p>
+</details>
+
+<details class="accordion">
+<summary>2026-12-28 — Gehackte Systeme und Beinahe-Militärschläge: Die größten KI-Fehler 2026 (t3n · DE)</summary>
+<p>Künstliche Intelligenz soll uns eigentlich im Arbeitsalltag unterstützen. Fehlerfrei ist sie aber nach wie vor nicht. Manchmal handelt es sich bei KI-Fehlern um lustige Pannen – und oft sollten sie uns Sorgen bereiten. Das zeigt der Rückblick auf das Jahr 2026. Wenn ein KI-Kellner der US-Kette Taco Bell versehentlich e
+
+Link: https://t3n.de/news/ausgebrochen-gehackt-eigenmaechtig-gehandelt-die-groessten-ki-fehler-2026-1778085/</p>
+</details>
+
+<details class="accordion">
+<summary>2026-12-28 — KI-Texte entlarven: Diese Merkmale verraten, ob ChatGPT oder ein Mensch am Werk war (t3n · DE)</summary>
+<p>Bist du dir nicht sicher, ob der Text, den du im Netz entdeckt hast, von einem Menschen oder einer KI verfasst wurde? Für Letzteres gibt es verräterische Anzeichen, auf die du achten kannst. Welche das sind und welche anderen Mittel es zur KI-Erkennung gibt. KI-Tools wie ChatGPT, Claude und Gemini produzieren mittlerwe
+
+Link: https://t3n.de/news/ki-texte-erkennen-merkmalen-chatgpt-mensch-1745388/</p>
+</details>
+
+<details class="accordion">
+<summary>2026-12-28 — Neuer Job als AI Strategy Lead gesucht? Schau dir unsere KI Jobs der Woche an (t3n · DE)</summary>
 <p>Unsere KI-Jobs der Woche für digitale Zukunftsgestalter. Entdecke die spannendsten Stellenangebote im Bereich Künstliche Intelligenz – von Machine Learning und Data Science über KI-gestützte Produktentwicklung bis hin zu innovativen Anwendungen in Marketing, Design, Projektmanagement und Business Development. Bad Nauhe
 
 Link: https://t3n.de/news/neuer-job-als-softwarearchitekt-fuer-kuenstliche-intelligenz-gesucht-schau-dir-unsere-ki-jobs-der-woche-1722550/</p>
 </details>
 
 <details class="accordion">
-<summary>2026-12-21 — &#8222;Dann haben wir schon bei den Bildern einen Einheitsbrei&#8220;: Wie KI unsere Esskultur beeinflusst (t3n · DE)</summary>
-<p>Auf Speisekarten mit makellosen Gerichten ist die Verwendung von KI am deutlichsten sichtbar. Doch auch auf anderen Ebenen findet die Technologie Eingang in unsere Esskultur. Eine Schweizer Forscherin gibt einen Einblick. Geht man durch die städtischen Fußgängerzonen, fallen an vielen Foodtrucks, Imbissen und so manche
+<summary>2026-12-28 — KI: Mistral erleidet Hackerangriff auf Sandboxes von Kunden (Golem.de · DE)</summary>
+<p>Bei Mistral AI hat es einen Sicherheitsvorfall gegeben. Welche Daten kopiert wurden, kann das Unternehmen nicht genau feststellen. (&lt;a href="https://www.golem.de/specials/mistral/"&gt;Mistral&lt;/a&gt;, &lt;a href="https://www.golem.de/specials/ki/"&gt;KI&lt;/a&gt;) &lt;img src="https://cpx.golem.de/cpx.php?class=17&amp;aid=216771&amp;page=1&
 
-Link: https://t3n.de/news/dann-haben-wir-schon-bei-den-bildern-einen-einheitsbrei-wie-ki-unsere-esskultur-beeinflusst-1779469/</p>
+Link: https://www.golem.de/news/ki-mistral-erleidet-hackerangriff-auf-sandboxes-von-kunden-2612-216771.html</p>
 </details>
 
 <details class="accordion">
-<summary>2026-12-21 — Khazna: Emiratisches Unternehmen will KI-Rechenzentrum bei Berlin bauen (Golem.de · DE)</summary>
-<p>Bis zu fünf Milliarden Euro könnten investiert werden. Der Bau des KI-Rechenzentrums soll auf Bundesebene verhandelt werden. (&lt;a href="https://www.golem.de/specials/ki/"&gt;KI&lt;/a&gt;, &lt;a href="https://www.golem.de/specials/rechenzentrum/"&gt;Rechenzentrum&lt;/a&gt;) &lt;img src="https://cpx.golem.de/cpx.php?class=17&amp;aid=216611&amp;p
+<summary>2026-12-28 — (g+) Codeberg, Grok und Github im Vergleich: Drei Plattformen, drei Strategien für die ... (Golem.de · DE)</summary>
+<p>Clevere Coding-Agenten schreiben und warten Software fast im Alleingang. Wir vergleichen, wie drei beliebte Entwicklungsplattformen KI integrieren. Eine Analyse von Tim Schürmann (&lt;a href="https://www.golem.de/specials/softwareentwicklung/"&gt;Softwareentwicklung&lt;/a&gt;, &lt;a href="https://www.golem.de/specials/ki/"&gt;KI&lt;/a&gt;) &lt;i
 
-Link: https://www.golem.de/news/khazna-emiratisches-unternehmen-will-ki-rechenzentrum-bei-berlin-bauen-2612-216611.html</p>
+Link: https://www.golem.de/news/codeberg-grok-und-github-im-vergleich-drei-plattformen-drei-strategien-fuer-die-ki-integration-2612-216767.html</p>
 </details>
 
 <details class="accordion">
-<summary>2026-12-21 — (g+) Agentische App-Builder: Wenn die Fachabteilung ihre Software selbst entwickelt (Golem.de · DE)</summary>
-<p>Mit Replit können Fachabteilungen eigene Apps entwickeln. Unser Test zeigt, wann es weiterhin die IT braucht. Ein Praxistest von Fabian Deitelhoff (&lt;a href="https://www.golem.de/specials/ki/"&gt;KI&lt;/a&gt;, &lt;a href="https://www.golem.de/specials/api/"&gt;API&lt;/a&gt;) &lt;img src="https://cpx.golem.de/cpx.php?class=17&amp;aid=216577&amp
+<summary>2026-12-28 — Gemini: Auch Google verpasst seiner KI zusätzliche Guardrails (t3n · DE)</summary>
+<p>Nach Anthropic und OpenAI: Jetzt hat auch Google seinen KI-Modellen freiwillig Sicherheitsrichtlinien auferlegt. Dabei geht es vor allem um Verschlüsselung. Google hat seinen Gemini-Modellen neue Beschränkungen auferlegt. Das Unternehmen will seine „Richtlinien zu verbotenen Verwendungszwecken generativer KI aktualisie
 
-Link: https://www.golem.de/news/agentische-app-builder-wenn-die-fachabteilung-ihre-software-selbst-entwickelt-2612-216577.html</p>
+Link: https://t3n.de/news/gemini-google-ki-guardrails-1780078/</p>
 </details>
 
 <details class="accordion">
-<summary>2026-12-21 — Microsoft: Nadella warnt vor KI-Fortschritt als Dauersteuer auf Cyberabwehr (Golem.de · DE)</summary>
-<p>Jeder KI-Fortschritt verteuere die Cyberabwehr, warnt Satya Nadella. Er will daher eine Abwehr-KI zum Preis der reinen Rechenleistung. (&lt;a href="https://www.golem.de/specials/security/"&gt;Security&lt;/a&gt;, &lt;a href="https://www.golem.de/specials/microsoft/"&gt;Microsoft&lt;/a&gt;) &lt;img src="https://cpx.golem.de/cpx.php?class=17&amp;ai
+<summary>2026-12-28 — Playstation 5: Sonys Pläne zum KI-Training mit Nutzerdaten erregen Kritik (Golem.de · DE)</summary>
+<p>Ob Sony auch Daten aus Offline-Spielsitzungen mit der Playstation 5 für das KI-Training nutzen will, bleibt unklar. (&lt;a href="https://www.golem.de/specials/playstation-5/"&gt;Playstation 5&lt;/a&gt;, &lt;a href="https://www.golem.de/specials/sony/"&gt;Sony&lt;/a&gt;) &lt;img src="https://cpx.golem.de/cpx.php?class=17&amp;aid=216766&amp;page=1
 
-Link: https://www.golem.de/news/microsoft-nadella-warnt-vor-ki-fortschritt-als-dauersteuer-auf-cyberabwehr-2612-216606.html</p>
+Link: https://www.golem.de/news/playstation-5-sonys-plaene-zum-ki-training-mit-nutzerdaten-erregen-kritik-2612-216766.html</p>
 </details>
 
 <details class="accordion">
-<summary>2026-12-21 — 61.435 Mal um Erlaubnis gefragt: Anthropics KI-Agenten bauen sich eine eigene Bürokratie (t3n · DE)</summary>
-<p>Anthropic lagert immer mehr Arbeit an KI-Agenten aus. Inzwischen sind 43.000 gleichzeitig für das Unternehmen tätig – deutlich mehr als Menschen. Diese sind im Team aber nicht immer besser als allein. Laut einem eigenen Bericht sind auf der am häufigsten genutzten Plattform bei Anthropic im Durchschnitt dauerhaft rund 
+<summary>2026-12-28 — Windows, MacOS: Anthropic gibt zu, Trojaner in Claude Desktop eingebaut zu haben (Golem.de · DE)</summary>
+<p>Die Datei kann diverse Informationen an Anthropic senden. Laut dem Unternehmen handelte es sich dabei um einen Test. (&lt;a href="https://www.golem.de/specials/anthropic/"&gt;Anthropic&lt;/a&gt;, &lt;a href="https://www.golem.de/specials/virus/"&gt;Virus&lt;/a&gt;) &lt;img src="https://cpx.golem.de/cpx.php?class=17&amp;aid=216765&amp;page=1&amp;
 
-Link: https://t3n.de/news/61-435-mal-um-erlaubnis-gefragt-anthropics-ki-agenten-bauen-sich-eine-eigene-buerokratie-1779454/</p>
+Link: https://www.golem.de/news/windows-macos-anthropic-gibt-zu-trojaner-in-claude-desktop-eingebaut-zu-haben-2612-216765.html</p>
 </details>
 
 <details class="accordion">
-<summary>2026-12-21 — Jolla Smartpad: Linux-Tablet mit On-Board-KI und E-Ink-Zusatzdisplay (Golem.de · DE)</summary>
-<p>Jollas Smartpad ist ein 8,4-Zoll-Tablet mit Linux-basiertem Sailfish OS. Über ein E-Ink-Cover mit Touchdisplay lässt sich auch lesen. (&lt;a href="https://www.golem.de/specials/jolla/"&gt;Jolla&lt;/a&gt;, &lt;a href="https://www.golem.de/specials/linux/"&gt;Linux&lt;/a&gt;) &lt;img src="https://cpx.golem.de/cpx.php?class=17&amp;aid=216607&amp;pa
+<summary>2026-12-25 — Top 10 UX Videos of 2026 (Nielsen Norman Group · EN)</summary>
+<p>The videos published in 2026 that were most popular at launch
 
-Link: https://www.golem.de/news/jolla-smartpad-linux-tablet-mit-on-board-ki-und-e-ink-zusatzdisplay-2612-216607.html</p>
-</details>
-
-<details class="accordion">
-<summary>2026-12-21 — Muse Glimmer 1.5: Was Metas neues Modell kann – und wo es eine klare Schwäche hat (t3n · DE)</summary>
-<p>Kurz vor Weihnachten veröffentlicht Meta mit Muse Glimmer 1.5 ein offenes KI-Modell, das lokal auf Mac oder Gaming-PC laufen soll. Beim Programmieren überzeugt es, beim Allgemeinwissen patzt es. Meta hat mit Muse Glimmer 1.5 ein neues Open-Weights-KI-Modell vorgestellt, das Nutzer:innen auf dem eigenen Rechner betreibe
-
-Link: https://t3n.de/news/muse-glimmer-1-5-was-metas-neues-modell-kann-und-wo-es-eine-klare-schwaeche-hat-1779462/</p>
-</details>
-
-<details class="accordion">
-<summary>2026-12-21 — BKA greift durch: Minderjähriger baut mit KI Darknet-Marktplatz für Drogenhandel (Golem.de · DE)</summary>
-<p>Der Prime Market genannte Marktplatz hatte zuletzt 11.000 Kundenkonten. Doch im September ist der Betreiber mit den eingezahlten Kryptowerten abgetaucht. (&lt;a href="https://www.golem.de/specials/darknet/"&gt;Darknet&lt;/a&gt;, &lt;a href="https://www.golem.de/specials/server/"&gt;Server&lt;/a&gt;) &lt;img src="https://cpx.golem.de/cpx.php?clas
-
-Link: https://www.golem.de/news/bka-greift-durch-minderjaehriger-baut-mit-ki-darknet-marktplatz-fuer-drogenhandel-2612-216601.html</p>
+Link: https://www.nngroup.com/articles/top-videos-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication</p>
 </details>
 
 <details class="accordion">
@@ -78,12 +85,5 @@ Link: https://www.golem.de/news/bka-greift-durch-minderjaehriger-baut-mit-ki-dar
 <p>These 10 user-experience articles published in 2026 were the most popular at launch.
 
 Link: https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication</p>
-</details>
-
-<details class="accordion">
-<summary>2026-12-18 — Google’s 2026 year in review: Research breakthroughs for the agentic era (Google AI Blog · EN)</summary>
-<p>&lt;img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp"&gt;Look back on a year of progress at Google that transformed how people work, create, and solve problems.
-
-Link: https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/</p>
 </details>
 <!-- AUTO-RESEARCH:END -->
